@@ -1,6 +1,4 @@
-# Murilo Fontes — Portfólio
-
-Site pessoal de Murilo Fontes, desenvolvedor full stack com foco em backend, arquitetura e busca.
+# Portfólio
 
 Publicado com GitHub Pages: https://murlokfs.github.io/portfolio/
 
